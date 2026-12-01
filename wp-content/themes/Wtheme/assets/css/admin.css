@@ -1,0 +1,20 @@
+/* AntiGravity - Admin Styles */
+.ag-meta-box textarea {
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    background: #1a1a2e;
+    color: #e2e8f0;
+    border: 1px solid #3a3a5a;
+    border-radius: 4px;
+    padding: 10px;
+    resize: vertical;
+    width: 100%;
+}
+
+.ag-meta-box label {
+    font-weight: 600;
+    color: #1d2327;
+    margin-bottom: 5px;
+    display: block;
+}

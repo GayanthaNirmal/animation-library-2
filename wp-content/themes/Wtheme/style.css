@@ -1,0 +1,20 @@
+/*
+Theme Name: UILibrary
+Theme URI: https://yourdomain.com
+Description: A free UI component library — browse, preview live, and copy clean HTML/CSS/JS code. Warm cream aesthetic, GSAP animations, glassmorphism nav.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.5
+Requires PHP: 8.0
+Author: Your Name
+Author URI: https://yourdomain.com
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: uilib
+Tags: light, custom-menu, custom-logo, featured-images, threaded-comments, translation-ready
+*/
+
+/* ============================================================
+   NOTE: All actual CSS styles are in assets/css/main.css
+   This file contains only the WordPress required theme header.
+   ============================================================ */
